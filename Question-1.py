@@ -1,0 +1,5 @@
+a=int(input())
+b=int(input())
+c=int(input())
+d=min(a,b,c)
+print(f"The minimum of {a}, {b}, {c} is",d)
